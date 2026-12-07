@@ -2,7 +2,7 @@
   "author": "James Chapman",
   "openalex_author_id": "A5027681613",
   "google_scholar": "https://scholar.google.com.au/citations?user=3I7cP7YAAAAJ&hl=en",
-  "last_updated": "2026-11-30T10:53:23.948653+00:00",
+  "last_updated": "2026-12-07T10:50:36.815066+00:00",
   "publication_count": 35,
   "publications_by_year": {
     "2026": 5,
@@ -47,7 +47,7 @@
       "doi": "10.1080/10643389.2026.2730190",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7213353130"
     },
     {
@@ -107,7 +107,7 @@
       "doi": "10.1016/j.jece.2026.121340",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 3,
+      "citations": 4,
       "openalex": "https://openalex.org/W7124828619"
     },
     {
@@ -125,7 +125,7 @@
       "doi": "10.1016/j.hazadv.2025.100996",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 5,
+      "citations": 6,
       "openalex": "https://openalex.org/W7117761312"
     },
     {
@@ -252,7 +252,7 @@
       "doi": "10.3390/molecules29245966",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 17,
+      "citations": 18,
       "openalex": "https://openalex.org/W4405535444"
     },
     {
@@ -271,7 +271,7 @@
       "doi": "10.1111/ijfs.17364",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 34,
+      "citations": 36,
       "openalex": "https://openalex.org/W4401045574"
     },
     {
@@ -311,7 +311,7 @@
       "doi": "10.1039/d3an01608k",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 5,
+      "citations": 6,
       "openalex": "https://openalex.org/W4391405660"
     },
     {
@@ -344,7 +344,7 @@
       "doi": "10.1016/j.scitotenv.2024.170013",
       "type": "review",
       "type_label": "Review Article",
-      "citations": 58,
+      "citations": 60,
       "openalex": "https://openalex.org/W4391056241"
     },
     {
@@ -410,7 +410,7 @@
       "doi": "10.1007/s00216-023-04849-7",
       "type": "review",
       "type_label": "Review Article",
-      "citations": 19,
+      "citations": 22,
       "openalex": "https://openalex.org/W4385607096"
     },
     {
@@ -428,7 +428,7 @@
       "doi": "10.1080/10408347.2023.2199864",
       "type": "review",
       "type_label": "Review Article",
-      "citations": 62,
+      "citations": 63,
       "openalex": "https://openalex.org/W4365443440"
     },
     {
@@ -455,7 +455,7 @@
       "doi": "10.1016/j.mtchem.2022.101242",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 31,
+      "citations": 33,
       "openalex": "https://openalex.org/W4310857076"
     },
     {
@@ -521,7 +521,7 @@
       "doi": "10.1016/j.jcis.2022.08.052",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 31,
+      "citations": 32,
       "openalex": "https://openalex.org/W4292162380"
     },
     {
@@ -602,9 +602,9 @@
       "year": 2022,
       "publication_date": "2022-03-06",
       "doi": "10.1007/s40735-022-00648-2",
-      "type": "article",
-      "type_label": "Journal Article",
-      "citations": 41,
+      "type": "review",
+      "type_label": "Review Article",
+      "citations": 43,
       "openalex": "https://openalex.org/W4220744323"
     },
     {
@@ -668,7 +668,7 @@
       "doi": "10.1039/d2va00059h",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 26,
+      "citations": 27,
       "openalex": "https://openalex.org/W4285294309"
     },
     {
