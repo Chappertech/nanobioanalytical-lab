@@ -2,16 +2,33 @@
   "author": "James Chapman",
   "openalex_author_id": "A5027681613",
   "google_scholar": "https://scholar.google.com.au/citations?user=3I7cP7YAAAAJ&hl=en",
-  "last_updated": "2026-12-14T16:42:04.290669+00:00",
-  "publication_count": 35,
+  "last_updated": "2026-12-21T08:14:51.047359+00:00",
+  "publication_count": 36,
   "publications_by_year": {
-    "2026": 5,
+    "2026": 6,
     "2025": 7,
     "2024": 6,
     "2023": 4,
     "2022": 13
   },
   "publications": [
+    {
+      "title": "The ability of near infrared spectroscopy to predict the concentration of polymers added to breadcrumbs: comparison of two instruments",
+      "authors": [
+        "Adam Kolobaric",
+        "Louwrens Christiaan Hoffman",
+        "James Chapman",
+        "Daniel Cozzolino"
+      ],
+      "journal": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "doi": "10.1016/j.saa.2026.129319",
+      "type": "article",
+      "type_label": "Journal Article",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7252199914"
+    },
     {
       "title": "Peatland Degradation Alters the Microbial–carbon–water Table Interactions that Regulate Carbon Storage",
       "authors": [
@@ -144,7 +161,7 @@
       "doi": "10.3390/s26010210",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 2,
+      "citations": 3,
       "openalex": "https://openalex.org/W7117659295"
     },
     {
@@ -179,7 +196,7 @@
       "doi": "10.1016/j.saa.2025.127190",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 4,
+      "citations": 5,
       "openalex": "https://openalex.org/W4416191303"
     },
     {
@@ -214,7 +231,7 @@
       "doi": "10.1016/j.mtchem.2025.102566",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 4,
+      "citations": 5,
       "openalex": "https://openalex.org/W4407280493"
     },
     {
@@ -231,7 +248,7 @@
       "doi": "10.1093/ijfood/vvaf012",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 6,
+      "citations": 7,
       "openalex": "https://openalex.org/W4406328366"
     },
     {
@@ -297,7 +314,7 @@
       "title": "Rapid screening of bacteriostatic and bactericidal antimicrobial agents against Escherichia coli by combining machine learning (artificial intelligence) and UV-VIS spectroscopy",
       "authors": [
         "Rebecca Orrell‐Trigg",
-        "M. Awad",
+        "Miyah N. Awad",
         "Sheeana Gangadoo",
         "Samuel Cheeseman",
         "Zo L. Shaw",
@@ -311,7 +328,7 @@
       "doi": "10.1039/d3an01608k",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 6,
+      "citations": 7,
       "openalex": "https://openalex.org/W4391405660"
     },
     {
@@ -395,7 +412,7 @@
       "doi": "10.3390/s23218969",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 4,
+      "citations": 5,
       "openalex": "https://openalex.org/W4388333589"
     },
     {
@@ -604,7 +621,7 @@
       "doi": "10.1007/s40735-022-00648-2",
       "type": "review",
       "type_label": "Review Article",
-      "citations": 44,
+      "citations": 45,
       "openalex": "https://openalex.org/W4220744323"
     },
     {
@@ -662,13 +679,13 @@
         "Vi Khanh Truong",
         "James Chapman"
       ],
-      "journal": "Environmental Science Advances",
+      "journal": "Environmental Science: Advances",
       "year": 2022,
       "publication_date": "2022-01-01",
       "doi": "10.1039/d2va00059h",
       "type": "article",
       "type_label": "Journal Article",
-      "citations": 27,
+      "citations": 28,
       "openalex": "https://openalex.org/W4285294309"
     },
     {
